@@ -5,4 +5,9 @@ The CoBra is a Sinclair Spectrum clone, with several additions.
 [TODO: elaborate]
 
 # FUSE requirements
-[TODO: fill in]
+* memory paging during RFSH using bit 7 of the R register
+* Z80-CTC
+* uPD FDC
+ * interrupt output
+ * support for Terminal Count input (controlled via Z80 CTC, based on interrupt count)
+ * write command with SK bit set (0x25)
