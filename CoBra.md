@@ -4,6 +4,9 @@ The ITCI "CoBra" (Computer Brasov).
 The CoBra is a Sinclair Spectrum clone, with several additions.
 [TODO: elaborate]
 
+See also: http://www.homecomputer.de/pages/easteurope_ro.html#cobra
+
+
 # FUSE requirements
 * memory paging during RFSH using bit 7 of the R register
 * Z80-CTC
