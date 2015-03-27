@@ -11,6 +11,7 @@ See also: http://www.homecomputer.de/pages/easteurope_ro.html#cobra
 * memory paging during RFSH using bit 7 of the R register
 * Z80-CTC
  * with vectored interrupts
+ * with level-triggerred interrupts
  * with option to disable and/or tweak ordinary frame interrupts
 * uPD FDC
  * interrupt output
