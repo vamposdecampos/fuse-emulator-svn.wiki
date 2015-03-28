@@ -9,6 +9,7 @@ See also: http://www.homecomputer.de/pages/easteurope_ro.html#cobra
 
 # FUSE requirements
 * memory paging during RFSH using bit 7 of the R register
+* i8255 (might get away without a full implementation) 
 * Z80-CTC
  * with vectored interrupts
  * with level-triggerred interrupts
