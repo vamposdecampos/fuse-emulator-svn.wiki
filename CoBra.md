@@ -18,3 +18,5 @@ See also: http://www.homecomputer.de/pages/easteurope_ro.html#cobra
  * interrupt output
  * support for Terminal Count input (controlled via Z80 CTC, based on interrupt count)
  * write command with SK bit set (0x25)
+* "CP/M 80-column" display mode (extra pixels painted over the border area)
+* snapshots
