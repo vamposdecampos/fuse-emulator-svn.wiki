@@ -12,3 +12,4 @@ See also: http://www.homecomputer.de/pages/easteurope_ro.html#hc85
  * 1024-byte RAM
 * uPD FDC: support for Terminal Count input (directly controlled by Z80 I/O)
 * memory subsystem: 1K page granularity
+* snapshots
